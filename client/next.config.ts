@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  transpilePackages: [
+    "@stacks/connect",
+    "@stacks/network",
+    "@stacks/transactions",
+  ],
   /* Security headers for all routes */
   async headers() {
     return [
